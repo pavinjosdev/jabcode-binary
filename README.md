@@ -1,6 +1,7 @@
 # jabcode-binary
 
 [JABCode](https://github.com/jabcode/jabcode) binaries for version 2.0.0.
+Compiled on Ubuntu 14.04 with gcc 4.8.4 and GNU Make 3.8.1.
 
 ## SHA256 sums
 
